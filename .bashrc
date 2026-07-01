@@ -123,15 +123,6 @@ export NVM_DIR="$HOME/.nvm"
 
 export PATH="$PATH:$HOME/.local/bin"
 
-# enable zoxide
-eval "$(zoxide init bash)"
-
-# enable cargo
-[ -f ~/.fzf.bash ] && source ~/.fzf.bash
-. "$HOME/.cargo/env"
-eval "$(fzf --bash)"
-
-# source git prompt if available
 # integrate new git prompt with colored prompt in the original .bashrc file
 # reference: https://oneuptime.com/blog/post/2026-03-02-how-to-customize-your-bash-prompt-ps1-on-ubuntu/view
 if [ -f /usr/lib/git-core/git-sh-prompt ]; then

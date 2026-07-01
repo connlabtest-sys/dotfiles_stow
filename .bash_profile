@@ -120,18 +120,6 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 
-# Created by `pipx` on 2026-03-19 09:29:42
-export PATH="$PATH:/home/ejhcaer/.local/bin"
-
-eval "$(zoxide init bash)"
-
-[ -f ~/.fzf.bash ] && source ~/.fzf.bash
-
-export PATH="$PATH:/path/to/added"
-. "$HOME/.cargo/env"
-
-eval "$(fzf --bash)"
-
 # Automatically source ~/.bashrc when the user login to the shell
 if [ -f ~/.bashrc ]; then
     source ~/.bashrc
